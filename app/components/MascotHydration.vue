@@ -31,7 +31,7 @@
     </div>
 
     <div class="mascot-info">
-      <h2 class="mascot-name">Sprout</h2>
+      <h2 class="mascot-name">IOTHealt</h2>
       <p class="mascot-subtitle">
         <template v-if="!hasData">Sensor belum mengirim data</template>
         <template v-else-if="isWilted">Tanaman butuh air!</template>

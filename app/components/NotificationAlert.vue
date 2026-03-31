@@ -14,7 +14,7 @@
 
         <!-- Message -->
         <div class="alert-body">
-          <h3 class="alert-headline">Hey! Time to hydrate your Sprout.</h3>
+          <h3 class="alert-headline">Waktunya menghidrasi!</h3>
           <p class="alert-detail">{{ alertMessage }}</p>
 
           <!-- Trigger source badge -->
@@ -88,7 +88,7 @@ function triggerShake() {
 function drinkWater() {
   // Award XP, close dialog, update mascot state (via shared state/store)
   isVisible.value = false
-  console.log('[HydroSprout] User drank water! +50 XP')
+  console.log('[IOTHealt] User drank water! +50 XP')
   // Emit event or call composable to update hydration state
 }
 

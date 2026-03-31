@@ -16,14 +16,14 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: 'Hydro-Sprout — Gamified Hydration Monitor',
+      title: 'IOTHealt — Gamified Hydration Monitor',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
           content:
-            'Track your hydration in real-time with Hydro-Sprout, a gamified IoT hydration monitoring system.',
+            'Track your hydration in real-time with IOTHealt, a gamified IoT hydration monitoring system.',
         },
       ],
       link: [

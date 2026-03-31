@@ -22,7 +22,7 @@
     <header class="app-header">
       <div class="header-logo">
         <span class="logo-icon">🌿</span>
-        <span class="logo-text">Hydro-Sprout</span>
+        <span class="logo-text">IOTHealt</span>
         <span
           class="pill-badge"
           :style="{ background: connectionBadgeBg, marginLeft: '12px' }"
